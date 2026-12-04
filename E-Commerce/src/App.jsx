@@ -9,7 +9,7 @@ import Notfound from "./components/Notfound/Notfound";
 import { UserContextProvider } from "./context/userContext";
 import ProductedRoutes from "./components/ProductedRoutes/ProductedRoutes";
 import ProductDetails from "./components/ProductDetails/ProductDetails";
-import CartContextProvider from "./context/CartContext";
+import CartContextProvider from "./context/cartContext";
 import { Toaster } from "react-hot-toast";
 import Checkout from "./components/Checkout/Checkout";
 import AllOrders from "./components/AllOrders/AllOrders";
@@ -93,7 +93,9 @@ function App() {
         { path: "*", element: <Notfound /> },
       ],
     },
-  ]);
+  ], {
+    basename: import.meta.env.BASE_URL,
+  });
 
   return (
     <>
