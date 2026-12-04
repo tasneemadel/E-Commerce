@@ -2,7 +2,7 @@ import { useContext, useEffect, useState } from "react";
 import { useParams } from "react-router-dom";
 import axios from "axios";
 import Loader from "../Loader/Loader";
-import { cartContext } from "../../context/CartContext";
+import { cartContext } from "../../context/cartContext";
 import toast from "react-hot-toast";
 
 export default function ProductDetails() {

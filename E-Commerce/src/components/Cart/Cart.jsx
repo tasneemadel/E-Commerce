@@ -1,6 +1,6 @@
 import { useContext, useEffect, useState } from "react";
 import { Link } from "react-router-dom";
-import { cartContext } from "../../context/CartContext";
+import { cartContext } from "../../context/cartContext";
 import "./Cart.css";
 
 export default function Cart() {

@@ -1,7 +1,7 @@
 import axios from "axios";
 import { useContext, useEffect, useState } from "react";
 import { Link } from "react-router-dom";
-import { cartContext } from "../../context/CartContext";
+import { cartContext } from "../../context/cartContext";
 import Loader from "../Loader/Loader";
 import toast from "react-hot-toast";
 

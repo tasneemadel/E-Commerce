@@ -2,7 +2,7 @@ import { useFormik } from "formik";
 import { useNavigate } from "react-router-dom";
 import * as Yup from "yup";
 import { useContext, useEffect, useRef, useState } from "react";
-import { cartContext } from "../../context/CartContext";
+import { cartContext } from "../../context/cartContext";
 import OrderSummary from "../OrderSummary/OrderSummary";
 import "./Checkout.css";
 

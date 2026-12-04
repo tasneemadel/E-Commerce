@@ -3,7 +3,7 @@ import { useContext, useEffect, useState } from "react";
 import "./Products.css";
 import Loader from "../Loader/Loader";
 import { Link } from "react-router-dom";
-import { cartContext } from "../../context/CartContext";
+import { cartContext } from "../../context/cartContext";
 import toast from "react-hot-toast";
 
 export default function Product() {
